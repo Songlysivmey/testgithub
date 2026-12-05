@@ -1,0 +1,38 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clamp Exercise</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    width: 100%;
+    padding: 20px;
+}
+
+.content {
+    width: clamp(300px, 100%, 800px);
+    height: 300px;
+    background-color: greenyellow;
+    margin: auto;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="content">
+        </div>
+    </div>
+
+</body>
+</html>

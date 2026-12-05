@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes moveBox {
+            0%{
+                transform: translateX(0);
+                background: blue;
+            }
+            25%{
+                transform: translateX(200px);
+                background: pink;
+            }
+            100%{
+                transform: translateX(200px);
+                background: red;
+            }
+            0%{
+                transform:scale(8);
+                background: blue;
+            }
+            30%{
+                /* transform: rotate(45deg); */
+                 background-color: blueviolet; 
+                /* transform: rotateX(90deg); */
+                /* transform: rotateY(45deg); */
+                /* transform: skew(56deg); */
+                 /* transform: skewX(56deg);  */
+                 /* transform: skewY(56deg);  */
+
+            }
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            /* background-color: rgb(243, 152, 16); */
+            animation: moveBox 2s ease-in-out infinite  alternate;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

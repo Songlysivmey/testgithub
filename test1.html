@@ -1,0 +1,127 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navigation Bar</title>
+   <style>
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    list-style: none; 
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #00bfff;
+}
+
+/* Hide checkbox and hamburger on desktop */
+ /* #menu-toggle {  */
+     /* display: none;  */
+ /* }  */
+
+ .hamburger { 
+      display: none;  
+     font-size: 25px; 
+     cursor: pointer; 
+ } 
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+         display: none; 
+        flex-direction: column;
+        width: 100%;
+        /* gap: 0; */
+       /* margin-top: 20px; */
+    }
+
+    .div-links li {
+        padding: 12px 0;
+        border-top: 1px solid #555;
+    }
+
+    /* Show menu when checkbox is checked */
+    /* #menu-toggle:checked ~ .div-links { */
+        /* display: flex; */
+    /* } */
+}
+
+   </style>
+
+</head>
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">Logo</div>
+
+        <!-- <input type="checkbox" id="menu-toggle"> -->
+
+        <label for="menu-toggle" class="hamburger">
+            ☰
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </div>
+
+</body>
+</html>
+
+</body>
+</html>

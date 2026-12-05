@@ -1,0 +1,16 @@
+.form-group {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    width: 100px;
+}
+
+
+
+.form-group input {
+    width: 250px;
+    height: 25px;
+    box-sizing: border-box;
+}

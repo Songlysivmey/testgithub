@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseduo</title>
+    <style>
+        .before::before{
+            content: "\2605";
+        }
+        .after::after{
+            content: "\2605";
+        }
+        .first_letter::first-letter{
+            font-size: 50px;
+        }
+        .first_letter::first-line{
+            font-size: 50px;
+        }
+        ::selection{
+            background-color: blue;
+            color: bisque;
+        }
+        input::placeholder{
+            background-color: aqua;
+
+        }
+        input:hover{
+            background-color: black;
+            /* color: blueviolet; */
+        }
+    </style>
+</head>
+<body>
+    <h2 class="before">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo, ut?</h2>
+    <h2 class="after">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo, ut?</h2>
+    <p class="first_letter">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error ad ea repellat et quasi repudiandae in. Voluptates omnis, quibusdam, asperiores animi quam officia sint impedit repellat, reiciendis nostrum iure accusantium.</p>
+    <input type="text" placeholder="type somthing" >
+</body>
+</html>
